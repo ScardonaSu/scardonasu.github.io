@@ -1,10 +1,10 @@
 {
   "index.html": "7b828af94dd7d28879eb770db2941c2326173d7f",
   "colombia-electrica.html": "425b9e8e6d7960a0e923ecd18eeeb42dd5b3814e",
-  "ce-login.jpg": "2a1986e87e975c110b21733a49ee001b861fcf08",
-  "ce-loading.jpg": "4f8ac922bf4bcdeeada72f998681a3b2fc741ffb",
-  "ce-hangar.jpg": "bd8ea18d33e637ce659ed016c5544a5142d9291d",
-  "ce-weapons.jpg": "65c489e232c85166dcd9c4cbc50d0695abed4537",
-  "ce-combat.jpg": "706af8190f2c5d0153999fd512445d10427adaf2",
-  "ce-figma-login.png": "f16ee92faf713a5d9d0a9f3f8143975dcdf7b267"
+  "assets/images/colombia-electrica/ce-login.jpg": "2a1986e87e975c110b21733a49ee001b861fcf08",
+  "assets/images/colombia-electrica/ce-loading.jpg": "4f8ac922bf4bcdeeada72f998681a3b2fc741ffb",
+  "assets/images/colombia-electrica/ce-hangar.jpg": "bd8ea18d33e637ce659ed016c5544a5142d9291d",
+  "assets/images/colombia-electrica/ce-weapons.jpg": "65c489e232c85166dcd9c4cbc50d0695abed4537",
+  "assets/images/colombia-electrica/ce-combat.jpg": "706af8190f2c5d0153999fd512445d10427adaf2",
+  "assets/images/colombia-electrica/ce-figma-login.png": "f16ee92faf713a5d9d0a9f3f8143975dcdf7b267"
 }
